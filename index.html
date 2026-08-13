@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flowist — Yasal belgeler</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0 auto; padding: 1.5rem 1.25rem 4rem; max-width: 44rem;
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #fff; color: #16202b;
+    }
+    @media (prefers-color-scheme: dark) { body { background: #10161d; color: #e6edf3; } }
+    h1 { font-size: 1.5rem; line-height: 1.3; margin: 0 0 .25rem; }
+    h2 { font-size: 1.075rem; margin: 2rem 0 .5rem; }
+    p { margin: 0 0 .85rem; }
+    .tarih { opacity: .7; font-size: .9rem; margin-bottom: 1.5rem; }
+    .diller { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 2rem; }
+    .diller button {
+      font: inherit; font-size: .85rem; padding: .3rem .7rem; cursor: pointer;
+      border: 1px solid currentColor; border-radius: 999px;
+      background: transparent; color: inherit; opacity: .55;
+    }
+    .diller button[aria-current="true"] { opacity: 1; font-weight: 600; }
+    footer { margin-top: 3rem; font-size: .85rem; opacity: .7; }
+    code { font-size: .9em; }
+  </style>
+</head>
+<body>
+  <!-- ÜRETİLMİŞ DOSYA — elle düzenleme. Yeniden üret: npx tsx scripts/yasal-disaver.ts -->
+  <h1>Flowist — Yasal belgeler</h1>
+  <p class="tarih">Legal documents · Rechtliche Dokumente · Documentos legales ·
+    Documents juridiques · 法的文書 · 法律文件</p>
+  <p><a href="gizlilik.html">Gizlilik Politikası / Privacy Policy</a></p>
+  <p><a href="kosullar.html">Kullanım Koşulları / Terms of Use</a></p>
+  <footer>
+    <p>Flowist · <code>com.aperio.flowist</code> · Zeki Çerçi · zekicerci01@gmail.com</p>
+  </footer>
+</body>
+</html>
